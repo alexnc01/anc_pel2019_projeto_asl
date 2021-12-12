@@ -96,7 +96,7 @@ while number_of_dense_layers < len(num_perceptrons_by_layers):
 
         # compiling the model...
         model.compile(loss='categorical_crossentropy',
-                      optimizer='rmsprop',
+                      optimizer='adam',
                       metrics=['accuracy', 'acc'])
         model.summary()
 
