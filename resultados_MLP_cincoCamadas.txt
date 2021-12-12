@@ -1,0 +1,60 @@
+Found 1520 images belonging to 10 classes.
+Found 380 images belonging to 10 classes.
+Found 162 images belonging to 10 classes.
+
+
+Number of Perceptrons on first layer: 8
+
+ Test accuracy: 0.09876543283462524
+
+
+Number of Perceptrons on first layer: 16
+
+ Test accuracy: 0.09876543283462524
+
+
+Number of Perceptrons on first layer: 32
+Epoch 00019: early stopping
+
+ Test accuracy: 0.8209876418113708
+
+
+Number of Perceptrons on first layer: 64
+Epoch 00040: early stopping
+
+ Test accuracy: 0.08641975373029709
+
+
+Number of Perceptrons on first layer: 128
+Epoch 00015: early stopping
+
+ Test accuracy: 0.8580247163772583
+
+
+Number of Perceptrons on first layer: 256
+Epoch 00018: early stopping
+
+ Test accuracy: 0.845678985118866
+
+
+Number of Perceptrons on first layer: 512
+Epoch 00016: early stopping
+
+ Test accuracy: 0.8333333134651184
+
+
+Number of Perceptrons on first layer: 1024
+
+ Test accuracy: 0.09876543283462524
+
+
+Number of Perceptrons on first layer: 2048
+Epoch 00018: early stopping
+
+ Test accuracy: 0.1111111119389534
+
+
+Number of Perceptrons on first layer: 4096
+Epoch 00014: early stopping
+
+ Test accuracy: 0.08641975373029709
